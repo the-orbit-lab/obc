@@ -1,0 +1,12 @@
+[package]
+name = "orbit-obc"
+version = "0.1.0"
+edition = "2024"
+description = "Rust flight software for the Orbit Lab CubeSat onboard computer."
+license = "Apache-2.0"
+repository = "https://github.com/orbit-lab/obc"
+
+[dependencies]
+cortex-m = "0.7"
+cortex-m-rt = "0.7"
+panic-halt = "1"
