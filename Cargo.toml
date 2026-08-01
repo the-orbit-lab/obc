@@ -6,6 +6,12 @@ description = "Rust flight software for the Orbit Lab CubeSat onboard computer."
 license = "Apache-2.0"
 repository = "https://github.com/orbit-lab/obc"
 
+[[bin]]
+name = "orbit-obc"
+path = "src/main.rs"
+test = false
+bench = false
+
 [dependencies]
 cortex-m = "0.7"
 cortex-m-rt = "0.7"
