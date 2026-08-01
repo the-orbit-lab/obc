@@ -1,9 +1,9 @@
 [toolchain]
 channel = "stable"
 components = [
-    "rust-src",
-    "rustfmt",
     "clippy",
+    "rustfmt",
+    "rust-src",
 ]
 targets = [
     "thumbv7em-none-eabihf",
